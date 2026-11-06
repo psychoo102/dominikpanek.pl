@@ -1,5 +1,5 @@
 ---
-title: "Mała władza, wielkie ego. Kiedy kontrola biletów staje się pokazem siły"
+title: "Kontrola biletów w Radomiu – mała władza, wielkie ego"
 description: "O kontroli biletów w Radomiu, podczas której zapomniano o ludzkiej godności."
 date: 2026-10-26
 author: "Dominik Panek"
@@ -9,6 +9,7 @@ category: "Publicystyka"
 
 tags:
   - Radom
+  - MZDiK
   - komunikacja miejska
   - prawa pasażera
   - dziennikarstwo
@@ -29,7 +30,7 @@ seo:
 ---
 
 <small>Dominik Panek · 26 października 2026</small>
-# Mała władza, wielkie ego. Kiedy kontrola biletów staje się pokazem siły
+# Kontrola biletów w Radomiu – mała władza, wielkie ego
 *O kontroli biletów w Radomiu, podczas której zapomniano o ludzkiej godności*
 
 ![Autobus linii 7 radomskiej komunikacji miejskiej jadący w kierunku osiedla Południe](/06.11.2026/autobus_radom.jpg)
