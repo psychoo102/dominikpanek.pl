@@ -152,12 +152,16 @@
   .article-content li {
     margin-bottom: 0.5rem;
   }
-
+  
   .article-content img {
-    width: 100%;
+    display: block;
+    max-width: 100%;
+    width: auto;
     height: auto;
-    border-radius: 0.75rem;
-    margin: 2rem 0 0.5rem;
+    max-height: 600px;
+    object-fit: contain;
+    border-radius: .75rem;
+    margin: 2rem auto .5rem;
   }
 
   .article-content hr {
