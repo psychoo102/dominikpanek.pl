@@ -18,9 +18,25 @@ function toggleTheme() {
 
 useHead(() => ({
   htmlAttrs: {
+    lang: 'pl',
     'data-theme': theme.value,
   },
+  titleTemplate: (titleChunk) => {
+    return titleChunk
+      ? `${titleChunk} | Dominik Panek`
+      : 'Dominik Panek'
+  },
 }))
+
+useSeoMeta({
+  title: 'Dziennikarstwo, technologie i projekty',
+  description:
+    'Oficjalna strona Dominika Panka. Publicystyka, dziennikarstwo, technologie i autorskie projekty.',
+  ogSiteName: 'Dominik Panek',
+  ogLocale: 'pl_PL',
+  ogType: 'website',
+  twitterCard: 'summary_large_image',
+})
 </script>
 
 <template>
