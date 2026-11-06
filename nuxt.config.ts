@@ -19,5 +19,13 @@ export default defineNuxtConfig({
     ],
   },
 
+  nitro: {
+    prerender: {
+      routes: [
+        '/blog/kontrola-biletow-w-radomiu',
+      ],
+    },
+  },
+
   compatibilityDate: '2026-11-06',
 })
