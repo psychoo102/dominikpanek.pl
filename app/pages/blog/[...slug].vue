@@ -2,6 +2,10 @@
 <script setup lang="ts">
 const route = useRoute()
 
+if (!route.params.slug) {
+  await navigateTo('/blog', { replace: true })
+}
+
 const { data: page } = await useAsyncData(
   `page-${route.path}`,
   () => queryCollection('content').path(route.path).first()
