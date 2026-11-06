@@ -2,8 +2,14 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineNuxtConfig({
   modules: [
+    '@nuxtjs/sitemap',
     '@nuxt/content',
   ],
+
+  site: {
+    url: 'https://dominikpanek.pl',
+    name: 'Dominik Panek',
+  },
 
   devtools: {
     enabled: true,
