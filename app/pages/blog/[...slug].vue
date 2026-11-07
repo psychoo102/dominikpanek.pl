@@ -47,10 +47,10 @@ useSeoMeta({
 
   articlePublishedTime: () =>
     page.value?.date
-      ? new Date(page.value.date).toISOString()
+      ? new Date(page.value?.meta.date).toISOString()
       : undefined,
 
-  author: () => page.value?.author || 'Dominik Panek',
+  author: () => page.value?.meta.author || 'Dominik Panek',
 
   twitterCard: 'summary_large_image',
 })
@@ -68,13 +68,13 @@ const structuredData = computed(() => ({
     '@id': canonicalUrl.value,
   },
 
-  datePublished: page.value?.date
-    ? new Date(page.value.date).toISOString()
+  datePublished: page.value?.meta.date
+    ? new Date(page.value?.meta.date).toISOString()
     : undefined,
 
   author: {
     '@type': 'Person',
-    name: page.value?.author || 'Dominik Panek',
+    name: page.value?.meta.author || 'Dominik Panek',
     url: 'https://dominikpanek.pl/about',
   },
 
