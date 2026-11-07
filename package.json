@@ -9,6 +9,7 @@
     "preview": "nuxt preview"
   },
   "dependencies": {
+    "@lucide/vue": "^1.70.0",
     "@nuxt/content": "^3.16.1",
     "@nuxtjs/sitemap": "^9.1.0",
     "better-sqlite3": "^13.0.3",
