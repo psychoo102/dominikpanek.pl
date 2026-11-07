@@ -86,7 +86,7 @@ useSeoMeta({
         </span>
 
         <span class="text-sm text-muted">
-          Built with Nuxt.
+          Built with Nuxt and 💖.
         </span>
       </div>
     </footer>

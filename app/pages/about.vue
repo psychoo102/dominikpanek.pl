@@ -1,36 +1,35 @@
-
 <script setup lang="ts">
 useSeoMeta({
   title: 'O mnie',
   description:
-    'Poznaj mnie bliżej. Łączę zainteresowanie technologią, programowaniem i dziennikarstwem.',
+    'Poznaj mnie bliżej. Student dziennikarstwa, pasjonat technologii i kreatywnego tworzenia — od programowania po własne wirtualne światy.',
   ogTitle: 'O mnie | Dominik Panek',
   ogDescription:
-    'Technologia, dziennikarstwo i projekty tworzone z ciekawości.',
+    'Technologia, dziennikarstwo i kreatywność. Kilka słów o mnie, moich zainteresowaniach i sposobie tworzenia.',
   ogType: 'profile',
 })
- 
+
 const areas = [
   {
     number: '01',
     title: 'Technologia',
     description:
-      'Programowanie, projektowanie systemów, infrastruktura serwerowa i eksperymentowanie z nowymi rozwiązaniami. Lubię rozumieć, jak coś działa pod maską, a jeszcze bardziej — samodzielnie to zbudować.',
-    tags: ['Software development', 'Backend', 'Infrastructure'],
+      'Od programowania i projektowania systemów, przez infrastrukturę serwerową, aż po eksperymentowanie z protokołami sieciowymi. Lubię zaglądać pod maskę gotowych rozwiązań, poznawać mechanizmy ich działania i sprawdzać, co mogę zbudować samodzielnie.',
+    tags: ['Software development', 'Networking', 'Infrastructure'],
   },
   {
     number: '02',
     title: 'Dziennikarstwo',
     description:
-      'Interesuje mnie opisywanie rzeczywistości, zadawanie pytań i zwracanie uwagi na problemy, które łatwo przeoczyć. Szczególnie cenię teksty, za którymi stoją konkretne obserwacje i rzetelna praca.',
+      'Rozwijam się w pisaniu tekstów, artykułów, newsów i felietonów. Interesuje mnie opisywanie rzeczywistości, zadawanie pytań, docieranie do informacji i przedstawianie tematów z różnych perspektyw.',
     tags: ['Publicystyka', 'Media', 'Research'],
   },
   {
     number: '03',
-    title: 'Tworzenie',
+    title: 'Kreatywność',
     description:
-      'Od pomysłu do działającego produktu. Najwięcej satysfakcji daje mi budowanie własnych projektów, testowanie koncepcji i stopniowe doprowadzanie ich do stanu, w którym mogą być używane przez innych.',
-    tags: ['Projekty własne', 'Open source', 'Eksperymenty'],
+      'Lubię tworzyć, eksperymentować i poznawać nowe dziedziny. Od montażu wideo i produkcji muzycznej, przez game design, projektowanie interfejsów i modele 3D, aż po wymyślanie historii oraz całych wirtualnych światów.',
+    tags: ['Game design', 'UI/UX', 'Creative projects'],
   },
 ]
 </script>
@@ -41,7 +40,7 @@ const areas = [
     <section class="relative overflow-hidden pt-12 md:pt-20">
       <div
         class="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-[var(--app-accent)] opacity-[0.07] blur-[100px]"
-      />
+      ></div>
 
       <div class="relative max-w-4xl">
         <p
@@ -53,16 +52,20 @@ const areas = [
         <h1
           class="mb-8 text-4xl font-black leading-tight tracking-tight md:text-6xl"
         >
-          Nie lubię ograniczać się do
-          <span class="text-[var(--app-accent)]">jednej dziedziny.</span>
+          Człowiek, level 27.
+          <span class="text-[var(--app-accent)]">
+            Nie lubię ograniczać się do jednej dziedziny.
+          </span>
         </h1>
 
         <p
           class="max-w-3xl text-lg leading-relaxed text-[var(--app-muted)] md:text-xl"
         >
-          Interesuję się technologią, programowaniem i dziennikarstwem.
-          Lubię zadawać pytania, rozkładać problemy na czynniki pierwsze
-          i sprawdzać, czy pomysł da się przekuć w coś rzeczywistego.
+          Od 2026 roku student dzienny dziennikarstwa na Uniwersytecie
+          Radomskim. Interesuję się technologią, programowaniem, mediami
+          i szeroko pojętym tworzeniem. Lubię poznawać nowe rzeczy,
+          zadawać pytania i sprawdzać, dokąd może zaprowadzić mnie
+          kolejny pomysł.
         </p>
       </div>
     </section>
@@ -73,34 +76,133 @@ const areas = [
         <p
           class="mb-3 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
         >
-          01 / Wprowadzenie
+          01 / Moja historia
         </p>
 
         <h2 class="text-3xl font-bold tracking-tight">
-          Z ciekawości do działania.
+          Od ciekawości do tworzenia.
         </h2>
       </div>
 
       <div class="space-y-5 text-base leading-relaxed text-[var(--app-muted)]">
         <p>
-          Najbardziej interesują mnie rzeczy, których nie da się poznać
-          wyłącznie z powierzchownego opisu. Chcę wiedzieć, dlaczego coś
-          działa, jakie decyzje stoją za danym rozwiązaniem i co można
-          zrobić lepiej.
+          Od lat związany z informatyką, komputerami, serwerami i
+          programowaniem. Zaczynałem od prostych przeróbek gotowych
+          skryptów, dostosowując je do własnych oczekiwań i pomysłów.
+          Z czasem samo modyfikowanie istniejących rozwiązań przestało
+          mi wystarczać. Chciałem wiedzieć, jak działają poszczególne
+          mechanizmy, co znajduje się pod ich powierzchnią i czy jestem
+          w stanie stworzyć coś podobnego samodzielnie.
         </p>
 
         <p>
-          W technologii oznacza to zaglądanie pod maskę systemów,
-          eksperymentowanie z architekturą i tworzenie własnych narzędzi.
-          W dziennikarstwie — dociekliwość, weryfikowanie informacji
-          i zwracanie uwagi na perspektywy, które nie zawsze są słyszalne.
+          Dzisiaj programowanie traktuję przede wszystkim jako jedną
+          z umiejętności pozwalających mi realizować własne pomysły.
+          To narzędzie kreatywnego wyrażania siebie, eksperymentowania
+          i budowania rzeczy, które wcześniej istniały jedynie
+          w mojej wyobraźni. Od niewielkich aplikacji, przez rozbudowane
+          systemy, aż po całe wirtualne światy.
         </p>
 
         <p>
-          Te dwa światy mają dla mnie więcej wspólnego, niż mogłoby się
-          wydawać. W obu najważniejsze są pytania, samodzielne myślenie
-          i gotowość do kwestionowania pierwszych odpowiedzi.
+          Poza tym rozwijam się również w obszarze tworzenia treści —
+          od tekstów i artykułów, przez newsy, aż po felietony.
+          Z ciekawości i chęci zdobywania nowej wiedzy oraz doświadczeń
+          zdarzało mi się również zagłębiać w zupełnie inne dziedziny
+          kreatywnej pracy.
         </p>
+
+        <p>
+          Próbowałem również swoich sił w tworzeniu materiałów na
+          platformy społecznościowe, takie jak YouTube, TikTok czy
+          Instagram. Zajmowałem się zarówno przygotowywaniem materiałów
+          wideo, jak i transmisjami na żywo. Obecnie nie prowadzę już
+          tej działalności, ale nie traktuję tego rozdziału jako
+          zamkniętego — od pewnego czasu chodzi mi po głowie powrót
+          do tworzenia i ponowne znalezienie swojego miejsca wśród
+          internetowych twórców.
+        </p>
+
+        <p>
+          Próbowałem swoich sił również w montażu wideo, produkcji
+          muzycznej i game designie. Ten ostatni interesuje mnie
+          szczególnie szeroko: od programowania gier i tworzenia
+          prostych modeli 3D, przez projektowanie interfejsów
+          użytkownika (UI/UX), aż po wymyślanie światów i pisanie
+          historii, które mogłyby stać się podstawą gry.
+        </p>
+
+        <p>
+          Nie zawsze chodzi o to, żeby osiągnąć perfekcję w każdej
+          z tych dziedzin. Czasami wystarczy, że wpadnę na jakiś pomysł —
+          „O, a może dzisiaj stworzę to i to?” — i nagle okazuje się,
+          że następne kilka godzin spędzam na poznawaniu tajników
+          czegoś zupełnie nowego. Lubię zaglądać za kulisy różnych
+          dziedzin, sprawdzać, jak wyglądają od środka, zdobywać nowe
+          umiejętności i przekonywać się, jak wiele jestem już w stanie
+          osiągnąć, łącząc ze sobą wszystko, czego nauczyłem się
+          do tej pory.
+        </p>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section
+      class="relative overflow-hidden rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] p-8 md:p-12"
+    >
+      <div
+        class="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-[var(--app-accent)] opacity-[0.06] blur-[90px]"
+      ></div>
+
+      <div class="relative">
+        <p
+          class="mb-6 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
+        >
+          02 / Moja filozofia
+        </p>
+
+        <blockquote
+          class="max-w-4xl text-2xl font-semibold leading-relaxed tracking-tight md:text-4xl"
+        >
+          „Nie chcę już tworzyć żadnych reguł. Jestem marzycielem.
+          Tworzę światy”.
+        </blockquote>
+
+        <p class="mt-6 text-sm text-[var(--app-muted)]">
+          — James Halliday, <span class="italic">Ready Player One</span>
+        </p>
+
+        <div class="mt-8 h-px w-16 bg-[var(--app-accent)] opacity-60"></div>
+
+        <div class="mt-8 max-w-2xl space-y-5 leading-relaxed text-[var(--app-muted)]">
+          <p>
+            To chyba ten cytat, który najlepiej oddaje to, kim jestem
+            i jak podchodzę do tworzenia. Niezależnie od tego, czego
+            się podejmuję, nie lubię sztywno trzymać się reguł ani
+            gotowych rozwiązań. Zawsze szukam w tym wszystkim
+            własnej drogi.
+          </p>
+
+          <p>
+            Na początku było słowo… a w moim przypadku — pomysł.
+            Nie ma większego znaczenia, czy chodzi o napisanie
+            prostego programu, zaprojektowanie całego systemu od
+            podstaw, stworzenie historii, dopisanie własnego
+            zakończenia do już istniejącej opowieści, czy nawet
+            zaplanowanie i wymyślenie całego wirtualnego świata.
+            Każdy z tych pomysłów jest dla mnie kolejną okazją,
+            żeby sprawdzić samego siebie.
+          </p>
+
+          <p>
+            Lubię przekonywać się, na jakim etapie jestem, do czego
+            jestem już zdolny i jak wiele potrafię osiągnąć,
+            wykorzystując zdobyte dotychczas umiejętności.
+            A jeszcze bardziej ciekawi mnie, dokąd zaprowadzi mnie
+            ta wiedza i jakie pomysły przyjdzie mi zrealizować
+            w przyszłości.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -110,11 +212,11 @@ const areas = [
         <p
           class="mb-3 text-sm font-semibold uppercase tracking-widest text-[var(--app-accent)]"
         >
-          02 / Obszary zainteresowań
+          03 / Obszary zainteresowań
         </p>
 
         <h2 class="text-3xl font-bold tracking-tight">
-          Co mnie napędza?
+          Różne drogi, jeden cel: tworzyć.
         </h2>
       </div>
 
@@ -151,31 +253,6 @@ const areas = [
       </div>
     </section>
 
-    <!-- Philosophy -->
-    <section
-      class="rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] p-8 md:p-12"
-      style="margin-top: 2rem;"
-    >
-      <p
-        class="mb-5 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
-      >
-        03 / Podejście
-      </p>
-
-      <blockquote
-        class="max-w-4xl text-2xl font-semibold leading-relaxed tracking-tight md:text-3xl"
-      >
-        „Najlepszym sposobem na zrozumienie czegoś jest często spróbowanie
-        zbudowania tego samodzielnie.”
-      </blockquote>
-
-      <p class="mt-6 max-w-2xl leading-relaxed text-[var(--app-muted)]">
-        Nie wszystko musi od razu być idealne. Wolę eksperymentować,
-        wyciągać wnioski, poprawiać błędy i stopniowo rozwijać pomysł,
-        niż zatrzymać się na samym planowaniu.
-      </p>
-    </section>
-
     <!-- Links -->
     <section class="grid gap-5 md:grid-cols-2">
       <NuxtLink
@@ -188,11 +265,15 @@ const areas = [
 
         <h2 class="text-2xl font-bold">
           Moje projekty
-          <span class="inline-block transition-transform group-hover:translate-x-2">→</span>
+          <span
+            class="inline-block transition-transform group-hover:translate-x-2"
+          >
+            →
+          </span>
         </h2>
 
         <p class="mt-3 text-sm text-[var(--app-muted)]">
-          Rozwiązania, eksperymenty i pomysły przekute w kod.
+          Rozwiązania, eksperymenty i pomysły przekute w rzeczywistość.
         </p>
       </NuxtLink>
 
@@ -206,7 +287,11 @@ const areas = [
 
         <h2 class="text-2xl font-bold">
           Blog i publicystyka
-          <span class="inline-block transition-transform group-hover:translate-x-2">→</span>
+          <span
+            class="inline-block transition-transform group-hover:translate-x-2"
+          >
+            →
+          </span>
         </h2>
 
         <p class="mt-3 text-sm text-[var(--app-muted)]">
