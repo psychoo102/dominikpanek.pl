@@ -1,4 +1,3 @@
-
 <script setup lang="ts">
 useSeoMeta({
   title: 'Projekty',
@@ -9,7 +8,22 @@ useSeoMeta({
     'Zobacz projekty, nad którymi pracuję — od infrastruktury serwerowej po własne aplikacje.',
 })
 
-const projects = [
+type ProjectStatus = 'active' | 'experimental' | 'merged'
+
+interface Project {
+  number: string
+  name: string
+  category: string
+  status: string
+  statusType: ProjectStatus
+  description: string
+  details: string
+  technologies: string[]
+  link: string | null
+  linkLabel: string | null
+}
+
+const projects: Project[] = [
   {
     number: '01',
     name: 'OASIS MMO',
@@ -26,15 +40,20 @@ const projects = [
   },
   {
     number: '02',
-    name: 'HL Relay [NAZWA ROBOCZA]',
+    name: 'HL Relay',
     category: 'Networking & infrastructure',
     status: 'Eksperymentalny',
     statusType: 'experimental',
     description:
-      'Projekt infrastruktury proxy/relay dla serwerów Counter-Strike 1.6. Celem jest stworzenie warstwy pośredniczącej, która pozwoli na bardziej elastyczne zarządzanie ruchem pomiędzy graczami a serwerami.',
+      'Projekt warstwy pośredniczącej dla serwerów GoldSrc, której zadaniem jest przekazywanie i odpowiednie kierowanie ruchem UDP pomiędzy graczami a serwerami docelowymi.',
     details:
-      'Eksperymentuję z protokołem GoldSrc, routingiem połączeń i mechanizmami komunikacji z serwerami gry. Projekt jest również okazją do poznania ograniczeń starego protokołu sieciowego i sposobów jego rozszerzania.',
-    technologies: ['Networking', 'GoldSrc', 'UDP', 'Rust'],
+      'Eksperymentuję z analizą ruchu sieciowego, obsługą protokołów 47 i 48 oraz mechanizmem czasowego przypisywania połączeń do konkretnych instancji serwera. Celem jest stworzenie elastycznej infrastruktury relay, uwzględniającej specyfikę starszych protokołów gier.',
+    technologies: [
+      'Networking',
+      'GoldSrc',
+      'UDP',
+      'Protocol Analysis',
+    ],
     link: null,
     linkLabel: null,
   },
@@ -47,16 +66,40 @@ const projects = [
     description:
       'Niewielki serwer UDP emulujący odpowiedzi protokołu zapytań GoldSrc. Pozwala eksperymentować z tym, w jaki sposób zewnętrzne narzędzia rozpoznają serwery Counter-Strike 1.6.',
     details:
-      'Projekt powstał między innymi po to, żeby sprawdzić zachowanie katalogów serwerów i narzędzi monitorujących wobec niestandardowych odpowiedzi A2S_INFO.',
-    technologies: ['Rust', 'UDP', 'GoldSrc', 'A2S_INFO'],
+      'Projekt powstał między innymi po to, żeby zbadać zachowanie katalogów serwerów i narzędzi monitorujących wobec niestandardowych odpowiedzi na zapytania A2S_INFO. Stanowi również podstawę do dalszych eksperymentów z komunikacją sieciową GoldSrc.',
+    technologies: ['UDP', 'GoldSrc', 'A2S_INFO', 'Protocol Analysis'],
     link: null,
     linkLabel: null,
   },
+  {
+    number: '04',
+    name: 'SlipeServer — ASE Improvements',
+    category: 'Open source contribution',
+    status: 'Scalony do głównej gałęzi',
+    statusType: 'merged',
+    description:
+      'Wkład w rozwój open-source’owego frameworka serwerowego SlipeServer dla Multi Theft Auto. Prace koncentrowały się na poprawie serializacji odpowiedzi ASE oraz mechanizmach raportowania liczby graczy.',
+    details:
+      'Implementacja obejmowała poprawki obsługi danych UTF-8, serializacji odpowiedzi, opcjonalną weryfikację liczby graczy per wrapper sieciowy oraz testy regresyjne. Zmiany uwzględniały również obsługę wielu wrapperów i współbieżny dostęp do reguł serwera.',
+    technologies: [
+      'C#',
+      '.NET',
+      'UDP',
+      'Networking',
+      'Unit Testing',
+    ],
+    link: 'https://github.com/mta-slipe/Slipe-Server/pull/588',
+    linkLabel: 'Pull Request #588',
+  },
 ]
 
-const statusClasses = {
-  active: 'border-[var(--app-accent)]/30 text-[var(--app-accent)]',
-  experimental: 'border-[var(--app-secondary)]/30 text-[var(--app-secondary)]',
+const statusClasses: Record<ProjectStatus, string> = {
+  active:
+    'border-[var(--app-accent)]/30 text-[var(--app-accent)]',
+  experimental:
+    'border-[var(--app-secondary)]/30 text-[var(--app-secondary)]',
+  merged:
+    'border-blue-500/30 text-blue-400',
 }
 </script>
 
@@ -66,7 +109,7 @@ const statusClasses = {
     <section class="relative overflow-hidden pt-12 md:pt-20">
       <div
         class="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-[var(--app-accent)] opacity-[0.07] blur-[100px]"
-      />
+      ></div>
 
       <div class="relative max-w-4xl">
         <p
@@ -79,10 +122,14 @@ const statusClasses = {
           class="mb-8 text-4xl font-black leading-tight tracking-tight md:text-6xl"
         >
           Pomysły, które
-          <span class="text-[var(--app-accent)]">zamieniam w rzeczywistość.</span>
+          <span class="text-[var(--app-accent)]">
+            zamieniam w rzeczywistość.
+          </span>
         </h1>
 
-        <p class="max-w-3xl text-lg leading-relaxed text-[var(--app-muted)] md:text-xl">
+        <p
+          class="max-w-3xl text-lg leading-relaxed text-[var(--app-muted)] md:text-xl"
+        >
           Projekty programistyczne, eksperymenty technologiczne i rozwiązania
           tworzone z ciekawości. Niektóre są rozwijane, inne dopiero
           sprawdzają swoje możliwości.
@@ -118,11 +165,15 @@ const statusClasses = {
         >
           <div class="mb-8 flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-              <span class="font-mono text-sm text-[var(--app-accent)] p-2" style="margin-right: 0.5rem;">
+              <span
+                class="mr-2 rounded-lg bg-[var(--app-background)] p-2 font-mono text-sm text-[var(--app-accent)]"
+              >
                 {{ project.number }}
               </span>
 
-              <span class="text-xs uppercase tracking-widest text-[var(--app-muted)]">
+              <span
+                class="text-xs uppercase tracking-widest text-[var(--app-muted)]"
+              >
                 {{ project.category }}
               </span>
             </div>
@@ -137,7 +188,9 @@ const statusClasses = {
 
           <div class="grid gap-8 md:grid-cols-[1.4fr_1fr]">
             <div>
-              <h3 class="mb-4 text-2xl font-bold tracking-tight md:text-3xl">
+              <h3
+                class="mb-4 text-2xl font-bold tracking-tight md:text-3xl"
+              >
                 {{ project.name }}
               </h3>
 
@@ -145,14 +198,18 @@ const statusClasses = {
                 {{ project.description }}
               </p>
 
-              <p class="text-sm leading-relaxed text-[var(--app-muted)] opacity-80">
+              <p
+                class="text-sm leading-relaxed text-[var(--app-muted)] opacity-80"
+              >
                 {{ project.details }}
               </p>
             </div>
 
             <div class="flex flex-col justify-between gap-8">
               <div>
-                <p class="mb-4 text-xs font-semibold uppercase tracking-widest text-[var(--app-muted)]">
+                <p
+                  class="mb-4 text-xs font-semibold uppercase tracking-widest text-[var(--app-muted)]"
+                >
                   Technologie i obszary
                 </p>
 
@@ -191,7 +248,9 @@ const statusClasses = {
     </section>
 
     <!-- Closing -->
-    <section class="rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] p-8 md:p-10" style="margin-top: 2rem;">
+    <section
+      class="mt-8 rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] p-8 md:p-10"
+    >
       <p
         class="mb-4 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
       >
@@ -205,7 +264,8 @@ const statusClasses = {
       <p class="max-w-2xl leading-relaxed text-[var(--app-muted)]">
         Portfolio będzie rozwijać się razem z projektami. Nie zależy mi
         na pokazywaniu wyłącznie gotowych produktów — interesuje mnie
-        również proces ich powstawania, eksperymenty i rozwiązane po drodze problemy.
+        również proces ich powstawania, eksperymenty i rozwiązane po drodze
+        problemy.
       </p>
 
       <NuxtLink
