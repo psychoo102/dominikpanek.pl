@@ -55,11 +55,50 @@ useSeoMeta({
   twitterCard: 'summary_large_image',
 })
 
+const structuredData = computed(() => ({
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+
+  headline: title.value,
+  description: description.value,
+
+  url: canonicalUrl.value,
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': canonicalUrl.value,
+  },
+
+  datePublished: page.value?.date
+    ? new Date(page.value.date).toISOString()
+    : undefined,
+
+  author: {
+    '@type': 'Person',
+    name: page.value?.author || 'Dominik Panek',
+    url: 'https://dominikpanek.pl/about',
+  },
+
+  publisher: {
+    '@type': 'Person',
+    name: 'Dominik Panek',
+    url: 'https://dominikpanek.pl',
+  },
+
+  inLanguage: 'pl-PL',
+}))
+
 useHead(() => ({
   link: [
     {
       rel: 'canonical',
       href: canonicalUrl.value,
+    },
+  ],
+
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(structuredData.value),
     },
   ],
 }))
