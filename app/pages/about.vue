@@ -2,8 +2,8 @@
 useSeoMeta({
   title: 'O mnie',
   description:
-    'Poznaj mnie bliżej. Student dziennikarstwa, pasjonat technologii i kreatywnego tworzenia — od programowania po własne wirtualne światy.',
-  ogTitle: 'O mnie | Dominik Panek',
+    'Poznaj mnie bliżej. Dominik Panek — student dziennikarstwa, pasjonat technologii i kreatywnego tworzenia. Jeden człowiek, wiele światów.',
+  ogTitle: 'Dominik Panek — Jeden człowiek. Wiele światów.',
   ogDescription:
     'Technologia, dziennikarstwo i kreatywność. Kilka słów o mnie, moich zainteresowaniach i sposobie tworzenia.',
   ogType: 'profile',
@@ -35,38 +35,111 @@ const areas = [
 </script>
 
 <template>
-  <main class="space-y-24 pb-20">
+  <div class="space-y-24 pb-20">
     <!-- Intro -->
-    <section class="relative overflow-hidden pt-12 md:pt-20">
+    <section class="relative overflow-hidden pt-8 md:pt-12">
       <div
-        class="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-[var(--app-accent)] opacity-[0.07] blur-[100px]"
+        class="pointer-events-none absolute -left-40 -top-20 h-96 w-96 rounded-full bg-[var(--app-accent)] opacity-[0.07] blur-[120px]"
       ></div>
 
-      <div class="relative max-w-4xl">
-        <p
-          class="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-[var(--app-accent)]"
-        >
-          Kilka słów o mnie
-        </p>
+      <div
+        class="relative grid items-center gap-12 md:grid-cols-[1fr_0.8fr] md:gap-16"
+      >
+        <!-- Intro text -->
+        <div class="relative z-10">
+          <p
+            class="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-[var(--app-accent)]"
+          >
+            Kilka słów o mnie
+          </p>
 
-        <h1
-          class="mb-8 text-4xl font-black leading-tight tracking-tight md:text-6xl"
-        >
-          Człowiek, level 27.
-          <span class="text-[var(--app-accent)]">
-            Nie lubię ograniczać się do jednej dziedziny.
-          </span>
-        </h1>
+          <h1
+            class="mb-5 text-5xl font-black leading-[1.05] tracking-tight md:text-6xl lg:text-7xl"
+          >
+            Dominik
+            <span class="block text-[var(--app-accent)]">
+              Panek.
+            </span>
+          </h1>
 
-        <p
-          class="max-w-3xl text-lg leading-relaxed text-[var(--app-muted)] md:text-xl"
-        >
-          Od 2026 roku student dzienny dziennikarstwa na Uniwersytecie
-          Radomskim. Interesuję się technologią, programowaniem, mediami
-          i szeroko pojętym tworzeniem. Lubię poznawać nowe rzeczy,
-          zadawać pytania i sprawdzać, dokąd może zaprowadzić mnie
-          kolejny pomysł.
-        </p>
+          <h2
+            class="mb-7 text-2xl font-semibold leading-tight tracking-tight md:text-3xl"
+          >
+            Jeden człowiek.
+            <span class="text-[var(--app-accent)]">
+              Wiele światów.
+            </span>
+          </h2>
+
+          <p
+            class="max-w-xl text-lg leading-relaxed text-[var(--app-muted)] md:text-xl"
+          >
+            Student dziennikarstwa na Uniwersytecie Radomskim,
+            pasjonat technologii i kreatywnego tworzenia.
+            Od programowania i mediów, przez eksperymentowanie
+            z nowymi dziedzinami, aż po własne projekty i wirtualne światy.
+          </p>
+
+          <div class="mt-9 flex flex-wrap items-center gap-3">
+            <span
+              class="rounded-full border border-[var(--app-border)] bg-[var(--app-surface)] px-4 py-2 text-xs font-medium text-[var(--app-muted)]"
+            >
+              Journalism student
+            </span>
+
+            <span
+              class="rounded-full border border-[var(--app-border)] bg-[var(--app-surface)] px-4 py-2 text-xs font-medium text-[var(--app-muted)]"
+            >
+              Technology enthusiast
+            </span>
+
+            <span
+              class="rounded-full border border-[var(--app-border)] bg-[var(--app-surface)] px-4 py-2 text-xs font-medium text-[var(--app-muted)]"
+            >
+              Creator
+            </span>
+          </div>
+        </div>
+
+        <!-- Portrait -->
+        <div class="relative mx-auto w-full max-w-[420px]">
+          <div
+            class="pointer-events-none absolute -inset-5 rounded-3xl bg-[var(--app-accent)] opacity-[0.08] blur-3xl"
+          ></div>
+
+          <div
+            class="relative overflow-hidden rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] shadow-2xl"
+          >
+            <img
+              src="/images/about-portrait.jpg"
+              alt="Dominik Panek w cyberpunkowej scenerii"
+              class="aspect-[9/16] w-full object-cover object-center"
+              fetchpriority="high"
+            />
+
+            <div
+              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"
+            ></div>
+
+            <div class="absolute inset-x-0 bottom-0 p-5 md:p-6">
+              <div class="mb-3 h-px w-10 bg-[var(--app-accent)]"></div>
+
+              <p
+                class="font-mono text-xs font-semibold tracking-[0.2em] text-white"
+              >
+                HUMAN / LVL 27
+              </p>
+
+              <p class="mt-2 text-xs text-white/60">
+                Somewhere between reality and imagination.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="pointer-events-none absolute -bottom-3 -right-3 h-16 w-16 rounded-br-2xl border-b border-r border-[var(--app-accent)] opacity-60"
+          ></div>
+        </div>
       </div>
     </section>
 
@@ -165,11 +238,11 @@ const areas = [
           class="max-w-4xl text-2xl font-semibold leading-relaxed tracking-tight md:text-4xl"
         >
           „Nie chcę już tworzyć żadnych reguł. Jestem marzycielem.
-          Tworzę światy”.
+          Tworzę światy”
         </blockquote>
 
         <p class="mt-6 text-sm text-[var(--app-muted)]">
-          — James Halliday, <span class="italic">Ready Player One</span>
+          James Halliday, <span class="italic">Ready Player One</span>
         </p>
 
         <div class="mt-8 h-px w-16 bg-[var(--app-accent)] opacity-60"></div>
@@ -299,5 +372,5 @@ const areas = [
         </p>
       </NuxtLink>
     </section>
-  </main>
+  </div>
 </template>
