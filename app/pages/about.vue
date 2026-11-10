@@ -43,10 +43,10 @@ const areas = [
       ></div>
 
       <div
-        class="relative grid items-center gap-12 md:grid-cols-[1fr_0.8fr] md:gap-16"
+        class="relative grid items-center gap-12 md:grid-cols-[1fr_0.8fr] md:gap-16 px-4 md:px-2 py-6"
       >
         <!-- Intro text -->
-        <div class="relative z-10">
+        <div class="relative z-10 px-2 py-4">
           <p
             class="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-[var(--app-accent)]"
           >
