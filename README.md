@@ -1,75 +1,100 @@
-# Nuxt Content Starter
+# dominikpanek.pl
 
-Look at the [Nuxt Content documentation](https://content.nuxt.com) to learn more.
+Personal portfolio and blog built with Nuxt 4. A place to showcase my projects, share technical articles, and document things I'm working on.
 
-## Setup
+**Live:** [dominikpanek.pl](https://dominikpanek.pl)
 
-Make sure to install dependencies:
+## About
+
+This repository contains the source code of my personal website.
+
+The website combines a personal portfolio with a blog focused on software development, technology, and my own projects.
+
+## Tech Stack
+
+- [Nuxt 4](https://nuxt.com/) — application framework
+- [Vue 3](https://vuejs.org/) — UI framework
+- [TypeScript](https://www.typescriptlang.org/) — type safety
+- [Tailwind CSS 4](https://tailwindcss.com/) — styling
+- [Nuxt Content](https://content.nuxt.com/) — content management
+- [Cloudflare Pages](https://pages.cloudflare.com/) — hosting and deployment
+- [pnpm](https://pnpm.io/) — package manager
+
+## Features
+
+- Responsive design
+- Dark and light themes
+- Project portfolio
+- Markdown-based blog powered by Nuxt Content
+- SEO metadata and Open Graph support
+- Mobile-friendly navigation
+
+## Getting Started
+
+### Requirements
+
+- Node.js (LTS)
+- pnpm
+
+### Installation
+
+Clone the repository:
 
 ```bash
-# npm
-npm install
+git clone https://github.com/psychoo102/dominikpanek.pl.git
+cd dominikpanek.pl
+```
 
-# pnpm
+Install dependencies:
+
+```bash
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+Start the development server:
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+The website will be available at `http://localhost:3000`.
 
-Build the application for production:
+### Production Build
 
 ```bash
-# npm
-npm run build
-
-# pnpm
 pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
 ```
 
-Locally preview production build:
+To preview the production build locally:
 
 ```bash
-# npm
-npm run preview
-
-# pnpm
 pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Project Structure
+
+```text
+.
+├── app/
+│   ├── assets/       # Global styles and assets
+│   ├── components/   # Reusable Vue components
+│   ├── pages/        # Application routes
+│   └── ...
+├── content/          # Blog articles and content
+├── public/           # Static public assets
+├── nuxt.config.ts    # Nuxt configuration
+├── content.config.ts # Nuxt Content configuration
+└── package.json
+```
+
+## Deployment
+
+The website is deployed using Cloudflare Pages.
+
+Production deployments are triggered by changes pushed to the configured Git branch.
+
+## License
+
+The source code and content in this repository are provided for personal and portfolio purposes.
+
+Unless explicitly stated otherwise, all rights to the website content, articles, graphics, and personal materials are reserved by their respective owners.
