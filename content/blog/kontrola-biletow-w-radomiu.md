@@ -15,6 +15,8 @@ tags:
   - dziennikarstwo
 
 published: true
+image: "/06.11.2026/autobus_radom.jpg"
+imageAlt: "Autobus linii 7 radomskiej komunikacji miejskiej"
 
 seo:
   title: "Kontrola biletów w Radomiu. Mała władza, wielkie ego"
