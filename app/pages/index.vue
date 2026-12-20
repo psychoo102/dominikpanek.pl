@@ -1,3 +1,13 @@
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Dziennikarstwo, technologie i projekty',
+  description:
+    'Oficjalna strona Dominika Panka. Publicystyka, dziennikarstwo, technologie i autorskie projekty.',
+  ogTitle: 'Dominik Panek — dziennikarstwo, technologie i projekty',
+  ogDescription:
+    'Publicystyka, artykuły o technologiach i autorskie projekty programistyczne Dominika Panka.',
+})
+</script>
 
 <template>
   <section class="py-20 md:py-32">

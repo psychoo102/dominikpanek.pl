@@ -20,6 +20,15 @@ const navigation = [
   { label: 'O mnie', to: '/about', icon: UserRound },
 ]
 
+const route = useRoute()
+const siteUrl = 'https://dominikpanek.pl'
+
+// Canonical bez końcowego ukośnika i bez parametrów zapytania
+const canonicalUrl = computed(() => {
+  const path = route.path.replace(/\/+$/, '')
+  return `${siteUrl}${path || '/'}`
+})
+
 function toggleTheme() {
   theme.value = theme.value === 'dark' ? 'light' : 'dark'
 }
@@ -32,7 +41,7 @@ useHead(() => ({
   titleTemplate: (titleChunk) =>
     titleChunk ? `${titleChunk} | Dominik Panek` : 'Dominik Panek',
   link: [
-    { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+    { rel: 'canonical', href: canonicalUrl.value },
     { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' },
     { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' },
     { rel: 'shortcut icon', href: '/favicon.ico' },
@@ -49,7 +58,11 @@ useSeoMeta({
   ogSiteName: 'Dominik Panek',
   ogLocale: 'pl_PL',
   ogType: 'website',
+  ogUrl: canonicalUrl,
+  ogImage: `${siteUrl}/og-image.png`,
+  ogImageAlt: 'Dominik Panek — dziennikarstwo, technologie i projekty',
   twitterCard: 'summary_large_image',
+  twitterImage: `${siteUrl}/og-image.png`,
 })
 </script>
 

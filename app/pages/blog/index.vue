@@ -1,21 +1,28 @@
 
 <script setup lang="ts">
-const { data: articles } = await useAsyncData('blog-index', async () => {
-  const documents = await queryCollection('content').all()
+const { data: articles } = await useAsyncData('blog-index', () =>
+  queryCollection('blog')
+    .where('published', '=', true)
+    .order('date', 'DESC')
+    .all()
+)
 
-  return documents
-    .filter(article =>
-      article.path.startsWith('/blog/') &&
-      article.meta?.published === true
-    )
-    .sort((a, b) =>
-      new Date(b.date).getTime() - new Date(a.date).getTime()
-    )
+const dateFormatter = new Intl.DateTimeFormat('pl-PL', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
 })
+
+function formatDate(value?: string | Date) {
+  return value ? dateFormatter.format(new Date(value)) : ''
+}
 
 useSeoMeta({
   title: 'Blog',
-  description: 'Artykuły, publicystyka i komentarze Dominika Panka.',
+  description:
+    'Artykuły, publicystyka i komentarze Dominika Panka — o mediach, technologiach i sprawach, które warto poruszać.',
+  ogTitle: 'Blog | Dominik Panek',
+  ogDescription: 'Artykuły, publicystyka i komentarze Dominika Panka.',
 })
 </script>
 
@@ -41,16 +48,21 @@ useSeoMeta({
         :key="article.path"
         class="rounded-xl border border-[var(--app-border)] bg-[var(--app-surface)] p-6"
       >
-        <p class="mb-2 text-sm text-[var(--app-muted)]">
-          {{ article.date }}
-        </p>
-
-        <NuxtLink
-          :to="article.path"
-          class="text-xl font-bold hover:text-[var(--app-accent)]"
+        <time
+          :datetime="new Date(article.date).toISOString()"
+          class="mb-2 block text-sm text-[var(--app-muted)]"
         >
-          {{ article.title }}
-        </NuxtLink>
+          {{ formatDate(article.date) }}
+        </time>
+
+        <h2 class="text-xl font-bold">
+          <NuxtLink
+            :to="article.path"
+            class="hover:text-[var(--app-accent)]"
+          >
+            {{ article.title }}
+          </NuxtLink>
+        </h2>
 
         <p class="mt-3 text-[var(--app-muted)]">
           {{ article.description }}

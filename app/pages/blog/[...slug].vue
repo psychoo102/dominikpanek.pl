@@ -1,17 +1,20 @@
-
 <script setup lang="ts">
 const route = useRoute()
+const siteUrl = 'https://dominikpanek.pl'
 
 if (!route.params.slug) {
   await navigateTo('/blog', { replace: true })
 }
 
-const { data: page } = await useAsyncData(
-  `page-${route.path}`,
-  () => queryCollection('content').path(route.path).first()
+// Ścieżki w bazie Nuxt Content są bez końcowego ukośnika
+const contentPath = route.path.replace(/\/+$/, '')
+
+const { data: page } = await useAsyncData(`blog-${contentPath}`, () =>
+  queryCollection('blog').path(contentPath).first()
 )
 
-if (!page.value) {
+// Szkice (published: false) zwracają 404, żeby nie wpadły do indeksu
+if (!page.value || page.value.published !== true) {
   throw createError({
     statusCode: 404,
     statusMessage: 'Page not found',
@@ -19,89 +22,76 @@ if (!page.value) {
   })
 }
 
-const title = computed(
-  () => page.value?.seo?.title || page.value?.title || 'Blog'
-)
+const article = page.value
 
-const description = computed(
-  () =>
-    page.value?.seo?.description ||
-    page.value?.description ||
-    'Artykuły i publicystyka Dominika Panka.'
-)
+const title =
+  article.seo?.title || article.metaTitle || article.title || 'Blog'
 
-const canonicalUrl = computed(
-  () => `https://dominikpanek.pl${route.path.replace(/\/?$/, '/')}`
-)
+const description =
+  article.seo?.description ||
+  article.metaDescription ||
+  article.description ||
+  'Artykuły i publicystyka Dominika Panka.'
+
+const keywords = [
+  ...((article.seo as { keywords?: string[] } | undefined)?.keywords ?? []),
+  ...(article.keywords ?? []),
+]
+
+const author = article.author || 'Dominik Panek'
+const published = new Date(article.date).toISOString()
+const modified = article.updatedAt
+  ? new Date(article.updatedAt).toISOString()
+  : undefined
+
+const image = article.image
+  ? new URL(article.image, siteUrl).toString()
+  : `${siteUrl}/og-image.png`
 
 useSeoMeta({
   title,
   description,
+  keywords: keywords.length ? [...new Set(keywords)].join(', ') : undefined,
+  author,
 
   ogTitle: title,
   ogDescription: description,
-  ogUrl: canonicalUrl,
   ogType: 'article',
-  ogLocale: 'pl_PL',
-  ogSiteName: 'Dominik Panek',
+  ogImage: image,
+  ogImageAlt: article.imageAlt || article.title,
+  // Wymiary podajemy tylko dla domyślnej grafiki OG
+  ogImageWidth: article.image ? undefined : 1200,
+  ogImageHeight: article.image ? undefined : 630,
+  twitterImage: image,
 
-  articlePublishedTime: () =>
-    page.value?.date
-      ? new Date(page.value?.meta.date).toISOString()
-      : undefined,
-
-  author: () => page.value?.meta.author || 'Dominik Panek',
-
-  twitterCard: 'summary_large_image',
+  articlePublishedTime: published,
+  articleModifiedTime: modified,
+  articleAuthor: [`${siteUrl}/about`],
+  articleSection: article.category,
+  articleTag: article.tags,
 })
 
-const structuredData = computed(() => ({
-  '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-
-  headline: title.value,
-  description: description.value,
-
-  url: canonicalUrl.value,
-  mainEntityOfPage: {
-    '@type': 'WebPage',
-    '@id': canonicalUrl.value,
-  },
-
-  datePublished: page.value?.meta.date
-    ? new Date(page.value?.meta.date).toISOString()
-    : undefined,
-
-  author: {
-    '@type': 'Person',
-    name: page.value?.meta.author || 'Dominik Panek',
-    url: 'https://dominikpanek.pl/about',
-  },
-
-  publisher: {
-    '@type': 'Person',
-    name: 'Dominik Panek',
-    url: 'https://dominikpanek.pl',
-  },
-
-  inLanguage: 'pl-PL',
-}))
-
-useHead(() => ({
-  link: [
-    {
-      rel: 'canonical',
-      href: canonicalUrl.value,
-    },
-  ],
-
-  script: [
-    {
-      type: 'application/ld+json',
-      innerHTML: JSON.stringify(structuredData.value),
-    },
-  ],
-}))
+// Autor i wydawca wskazują na tożsamość z nuxt.config (schemaOrg.identity)
+useSchemaOrg([
+  defineArticle({
+    '@type': 'BlogPosting',
+    headline: article.title,
+    description,
+    image,
+    datePublished: published,
+    dateModified: modified ?? published,
+    keywords: keywords.length ? [...new Set(keywords)] : undefined,
+    articleSection: article.category,
+    inLanguage: 'pl-PL',
+  }),
+  defineBreadcrumb({
+    itemListElement: [
+      { name: 'Start', item: '/' },
+      { name: 'Blog', item: '/blog' },
+      { name: article.title },
+    ],
+  }),
+])
 </script>
 
 <template>
