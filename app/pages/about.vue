@@ -1,4 +1,18 @@
 <script setup lang="ts">
+useHead({
+  link: [
+    {
+      rel: 'preload',
+      as: 'image',
+      type: 'image/webp',
+      href: '/images/about-portrait-706.webp',
+      imagesrcset: '/images/about-portrait-420.webp 420w, /images/about-portrait-706.webp 706w',
+      imagesizes: '(min-width: 768px) 420px, calc(100vw - 3rem)',
+      fetchpriority: 'high',
+    },
+  ],
+})
+
 useSeoMeta({
   title: 'O mnie',
   description:
@@ -111,10 +125,15 @@ const areas = [
             class="relative overflow-hidden rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] shadow-2xl"
           >
             <img
-              src="/images/about-portrait.jpg"
+              src="/images/about-portrait-706.webp"
+              srcset="/images/about-portrait-420.webp 420w, /images/about-portrait-706.webp 706w"
+              sizes="(min-width: 768px) 420px, calc(100vw - 3rem)"
+              width="706"
+              height="1536"
               alt="Dominik Panek w cyberpunkowej scenerii"
               class="aspect-[9/16] w-full object-cover object-center"
               fetchpriority="high"
+              decoding="async"
             />
 
             <div

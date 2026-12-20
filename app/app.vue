@@ -42,6 +42,9 @@ useHead(() => ({
     titleChunk ? `${titleChunk} | Dominik Panek` : 'Dominik Panek',
   link: [
     { rel: 'canonical', href: canonicalUrl.value },
+    { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/inter-latin-wght-normal.woff2', crossorigin: 'anonymous' },
+    { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/inter-latin-ext-wght-normal.woff2', crossorigin: 'anonymous' },
+    { rel: 'alternate', type: 'application/rss+xml', title: 'Dominik Panek — blog', href: '/feed.xml' },
     { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' },
     { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' },
     { rel: 'shortcut icon', href: '/favicon.ico' },

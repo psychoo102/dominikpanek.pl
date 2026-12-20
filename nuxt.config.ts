@@ -64,7 +64,7 @@ export default defineNuxtConfig({
       // `about.html` zamiast `about/index.html` — Cloudflare serwuje wtedy /about
       // bez przekierowania na /about/, więc adresy zgadzają się z canonicalami
       autoSubfolderIndex: false,
-      routes: ['/', '/sitemap.xml', '/robots.txt'],
+      routes: ['/', '/sitemap.xml', '/robots.txt', '/feed.xml'],
     },
   },
 
