@@ -113,6 +113,8 @@ const areas = [
               Creator
             </span>
           </div>
+
+          <SocialLinks :size="20" class="mt-6 -ml-2" />
         </div>
 
         <!-- Portrait -->

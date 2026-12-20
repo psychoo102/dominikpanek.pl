@@ -114,14 +114,18 @@ useSeoMeta({
 
     <!-- Footer -->
     <footer class="border-t border-border">
-      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-8 sm:flex-row sm:justify-between">
+      <div class="mx-auto flex max-w-6xl flex-col gap-4 px-6 py-8 sm:flex-row sm:items-center sm:justify-between">
         <span class="text-sm text-muted">
           © {{ new Date().getFullYear() }} Dominik Panek
         </span>
 
-        <span class="text-sm text-muted">
-          Built with Nuxt and 💖.
-        </span>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <SocialLinks class="-ml-2 sm:ml-0" />
+
+          <span class="text-sm text-muted">
+            Built with Nuxt and 💖.
+          </span>
+        </div>
       </div>
     </footer>
 
