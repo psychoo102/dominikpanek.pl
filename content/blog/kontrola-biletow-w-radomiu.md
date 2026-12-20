@@ -31,11 +31,7 @@ seo:
     - komunikacja miejska Radom
 ---
 
-<small>Dominik Panek · 26 października 2026</small>
-# Mała władza, wielkie ego. Kiedy kontrola biletów staje się pokazem siły
-*O kontroli biletów w Radomiu, podczas której zapomniano o ludzkiej godności*
-
-![Autobus linii 7 radomskiej komunikacji miejskiej jadący w kierunku osiedla Południe](/06.11.2026/autobus_radom.jpg)
+![Autobus linii 7 radomskiej komunikacji miejskiej jadący w kierunku osiedla Południe](/06.11.2026/autobus_radom.webp){width="650" height="405"}
 <small>Autobus linii 7 radomskiej komunikacji miejskiej. Zdjęcie ilustracyjne. Fot. Dominik Panek.</small>
 
 Ile władzy potrzeba, żeby człowiek zapomniał o podstawowej przyzwoitości? Okazuje się, że czasami wystarczy identyfikator, uprawnienie do sprawdzania biletów i przekonanie, że pasażer stojący po drugiej stronie nie ma nic do powiedzenia.
@@ -52,7 +48,7 @@ A dziewczyna? Zapłakana, wyraźnie roztrzęsiona całą sytuacją, upokarzana n
 
 Nie wiem, co działo się w tamtej chwili w głowie tej młodej osoby. Trudno mi jednak uwierzyć, że takie doświadczenie można po prostu szybko wyrzucić z pamięci. Jako dorośli ludzie, w czasach, gdy tak wiele mówi się o problemach ze zdrowiem psychicznym dzieci i nastolatków, powinniśmy raczej dbać o to, by nie dokładać im kolejnych powodów do cierpienia.
 
-![Żółty kasownik biletowy do kasowania biletów i zbliżania kart w autobusie komunikacji miejskiej](/06.11.2026/kasownik.png)
+![Żółty kasownik biletowy do kasowania biletów i zbliżania kart w autobusie komunikacji miejskiej](/06.11.2026/kasownik.webp){width="500" height="750" loading="lazy"}
 <small>*Kasownik biletowy w autobusie komunikacji miejskiej. Zdjęcie ilustracyjne. Fot. [MART PRODUCTION](https://www.pexels.com/photo/city-road-person-street-7252215/) / Pexels.*</small>
 ## Identyfikator nie daje prawa do poniżania
 
