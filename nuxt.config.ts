@@ -48,7 +48,12 @@ export default defineNuxtConfig({
       name: 'Dominik Panek',
       url: 'https://dominikpanek.pl',
       image: '/images/about-portrait.jpg',
-      sameAs: ['https://github.com/psychoo102'],
+      sameAs: [
+        'https://github.com/psychoo102',
+        'https://www.instagram.com/imps7ch0',
+        'https://kick.com/imps7ch0',
+        'https://www.tiktok.com/@imps7ch0',
+      ],
     },
   },
 
