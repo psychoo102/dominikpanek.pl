@@ -16,34 +16,34 @@ useHead({
 useSeoMeta({
   title: 'O mnie',
   description:
-    'Poznaj mnie bliżej. Dominik Panek — student dziennikarstwa, pasjonat technologii i kreatywnego tworzenia. Jeden człowiek, wiele światów.',
+    'Dominik Panek — student dziennikarstwa na Uniwersytecie Radomskim, programista i twórca. Piszę artykuły, buduję własne systemy i serwery gier, tworzę.',
   ogTitle: 'Dominik Panek — Jeden człowiek. Wiele światów.',
   ogDescription:
-    'Technologia, dziennikarstwo i kreatywność. Kilka słów o mnie, moich zainteresowaniach i sposobie tworzenia.',
+    'Dziennikarstwo, technologia i tworzenie. Kim jestem, czym się zajmuję i jak podchodzę do nowych pomysłów.',
   ogType: 'profile',
 })
 
 const areas = [
   {
     number: '01',
-    title: 'Technologia',
+    title: 'Dziennikarstwo',
     description:
-      'Od programowania i projektowania systemów, przez infrastrukturę serwerową, aż po eksperymentowanie z protokołami sieciowymi. Lubię zaglądać pod maskę gotowych rozwiązań, poznawać mechanizmy ich działania i sprawdzać, co mogę zbudować samodzielnie.',
-    tags: ['Software development', 'Networking', 'Infrastructure'],
+      'Piszę artykuły, newsy i felietony. Zadaję pytania, docieram do źródeł i opisuję tematy z różnych perspektyw — od spraw lokalnych po bezpieczeństwo IT.',
+    tags: ['Publicystyka', 'Newsy', 'Research'],
   },
   {
     number: '02',
-    title: 'Dziennikarstwo',
+    title: 'Technologia',
     description:
-      'Rozwijam się w pisaniu tekstów, artykułów, newsów i felietonów. Interesuje mnie opisywanie rzeczywistości, zadawanie pytań, docieranie do informacji i przedstawianie tematów z różnych perspektyw.',
-    tags: ['Publicystyka', 'Media', 'Research'],
+      'Programuję aplikacje i systemy, stawiam serwery i rozbieram protokoły sieciowe na części. Najbardziej lubię zaglądać pod maskę gotowych rozwiązań i budować własne.',
+    tags: ['Programowanie', 'Sieci', 'Infrastruktura'],
   },
   {
     number: '03',
-    title: 'Kreatywność',
+    title: 'Tworzenie',
     description:
-      'Lubię tworzyć, eksperymentować i poznawać nowe dziedziny. Od montażu wideo i produkcji muzycznej, przez game design, projektowanie interfejsów i modele 3D, aż po wymyślanie historii oraz całych wirtualnych światów.',
-    tags: ['Game design', 'UI/UX', 'Creative projects'],
+      'Game design, interfejsy, modele 3D, montaż wideo i muzyka. Wracam też do transmisji na żywo — jako PS7CH0 na Kicku i TikToku.',
+    tags: ['Game design', 'UI/UX', 'Streaming'],
   },
 ]
 </script>
@@ -88,29 +88,28 @@ const areas = [
           <p
             class="max-w-xl text-lg leading-relaxed text-[var(--app-muted)] md:text-xl"
           >
-            Student dziennikarstwa na Uniwersytecie Radomskim,
-            pasjonat technologii i kreatywnego tworzenia.
-            Od programowania i mediów, przez eksperymentowanie
-            z nowymi dziedzinami, aż po własne projekty i wirtualne światy.
+            Studiuję dziennikarstwo na Uniwersytecie Radomskim, programuję
+            i tworzę własne projekty. Piszę o tym, co mnie porusza, buduję to,
+            czego mi brakuje, i sprawdzam, jak działają rzeczy pod powierzchnią.
           </p>
 
           <div class="mt-9 flex flex-wrap items-center gap-3">
             <span
               class="rounded-full border border-[var(--app-border)] bg-[var(--app-surface)] px-4 py-2 text-xs font-medium text-[var(--app-muted)]"
             >
-              Journalism student
+              Student dziennikarstwa
             </span>
 
             <span
               class="rounded-full border border-[var(--app-border)] bg-[var(--app-surface)] px-4 py-2 text-xs font-medium text-[var(--app-muted)]"
             >
-              Technology enthusiast
+              Programista
             </span>
 
             <span
               class="rounded-full border border-[var(--app-border)] bg-[var(--app-surface)] px-4 py-2 text-xs font-medium text-[var(--app-muted)]"
             >
-              Creator
+              Twórca
             </span>
           </div>
 
@@ -164,153 +163,17 @@ const areas = [
       </div>
     </section>
 
-    <!-- About -->
-    <section class="grid gap-10 md:grid-cols-[1fr_1.2fr] md:gap-16">
-      <div>
-        <p
-          class="mb-3 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
-        >
-          01 / Moja historia
-        </p>
-
-        <h2 class="text-3xl font-bold tracking-tight">
-          Od ciekawości do tworzenia.
-        </h2>
-      </div>
-
-      <div class="space-y-5 text-base leading-relaxed text-[var(--app-muted)]">
-        <p>
-          Od lat związany z informatyką, komputerami, serwerami i
-          programowaniem. Zaczynałem od prostych przeróbek gotowych
-          skryptów, dostosowując je do własnych oczekiwań i pomysłów.
-          Z czasem samo modyfikowanie istniejących rozwiązań przestało
-          mi wystarczać. Chciałem wiedzieć, jak działają poszczególne
-          mechanizmy, co znajduje się pod ich powierzchnią i czy jestem
-          w stanie stworzyć coś podobnego samodzielnie.
-        </p>
-
-        <p>
-          Dzisiaj programowanie traktuję przede wszystkim jako jedną
-          z umiejętności pozwalających mi realizować własne pomysły.
-          To narzędzie kreatywnego wyrażania siebie, eksperymentowania
-          i budowania rzeczy, które wcześniej istniały jedynie
-          w mojej wyobraźni. Od niewielkich aplikacji, przez rozbudowane
-          systemy, aż po całe wirtualne światy.
-        </p>
-
-        <p>
-          Poza tym rozwijam się również w obszarze tworzenia treści —
-          od tekstów i artykułów, przez newsy, aż po felietony.
-          Z ciekawości i chęci zdobywania nowej wiedzy oraz doświadczeń
-          zdarzało mi się również zagłębiać w zupełnie inne dziedziny
-          kreatywnej pracy.
-        </p>
-
-        <p>
-          Próbowałem również swoich sił w tworzeniu materiałów na
-          platformy społecznościowe, takie jak YouTube, TikTok czy
-          Instagram. Zajmowałem się zarówno przygotowywaniem materiałów
-          wideo, jak i transmisjami na żywo. Obecnie nie prowadzę już
-          tej działalności, ale nie traktuję tego rozdziału jako
-          zamkniętego — od pewnego czasu chodzi mi po głowie powrót
-          do tworzenia i ponowne znalezienie swojego miejsca wśród
-          internetowych twórców.
-        </p>
-
-        <p>
-          Próbowałem swoich sił również w montażu wideo, produkcji
-          muzycznej i game designie. Ten ostatni interesuje mnie
-          szczególnie szeroko: od programowania gier i tworzenia
-          prostych modeli 3D, przez projektowanie interfejsów
-          użytkownika (UI/UX), aż po wymyślanie światów i pisanie
-          historii, które mogłyby stać się podstawą gry.
-        </p>
-
-        <p>
-          Nie zawsze chodzi o to, żeby osiągnąć perfekcję w każdej
-          z tych dziedzin. Czasami wystarczy, że wpadnę na jakiś pomysł —
-          „O, a może dzisiaj stworzę to i to?” — i nagle okazuje się,
-          że następne kilka godzin spędzam na poznawaniu tajników
-          czegoś zupełnie nowego. Lubię zaglądać za kulisy różnych
-          dziedzin, sprawdzać, jak wyglądają od środka, zdobywać nowe
-          umiejętności i przekonywać się, jak wiele jestem już w stanie
-          osiągnąć, łącząc ze sobą wszystko, czego nauczyłem się
-          do tej pory.
-        </p>
-      </div>
-    </section>
-
-    <!-- Philosophy -->
-    <section
-      class="relative overflow-hidden rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] p-8 md:p-12"
-    >
-      <div
-        class="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-[var(--app-accent)] opacity-[0.06] blur-[90px]"
-      ></div>
-
-      <div class="relative">
-        <p
-          class="mb-6 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
-        >
-          02 / Moja filozofia
-        </p>
-
-        <blockquote
-          class="max-w-4xl text-2xl font-semibold leading-relaxed tracking-tight md:text-4xl"
-        >
-          „Nie chcę już tworzyć żadnych reguł. Jestem marzycielem.
-          Tworzę światy”
-        </blockquote>
-
-        <p class="mt-6 text-sm text-[var(--app-muted)]">
-          James Halliday, <span class="italic">Ready Player One</span>
-        </p>
-
-        <div class="mt-8 h-px w-16 bg-[var(--app-accent)] opacity-60"></div>
-
-        <div class="mt-8 max-w-2xl space-y-5 leading-relaxed text-[var(--app-muted)]">
-          <p>
-            To chyba ten cytat, który najlepiej oddaje to, kim jestem
-            i jak podchodzę do tworzenia. Niezależnie od tego, czego
-            się podejmuję, nie lubię sztywno trzymać się reguł ani
-            gotowych rozwiązań. Zawsze szukam w tym wszystkim
-            własnej drogi.
-          </p>
-
-          <p>
-            Na początku było słowo… a w moim przypadku — pomysł.
-            Nie ma większego znaczenia, czy chodzi o napisanie
-            prostego programu, zaprojektowanie całego systemu od
-            podstaw, stworzenie historii, dopisanie własnego
-            zakończenia do już istniejącej opowieści, czy nawet
-            zaplanowanie i wymyślenie całego wirtualnego świata.
-            Każdy z tych pomysłów jest dla mnie kolejną okazją,
-            żeby sprawdzić samego siebie.
-          </p>
-
-          <p>
-            Lubię przekonywać się, na jakim etapie jestem, do czego
-            jestem już zdolny i jak wiele potrafię osiągnąć,
-            wykorzystując zdobyte dotychczas umiejętności.
-            A jeszcze bardziej ciekawi mnie, dokąd zaprowadzi mnie
-            ta wiedza i jakie pomysły przyjdzie mi zrealizować
-            w przyszłości.
-          </p>
-        </div>
-      </div>
-    </section>
-
     <!-- Areas -->
     <section>
       <div class="mb-10">
         <p
           class="mb-3 text-sm font-semibold uppercase tracking-widest text-[var(--app-accent)]"
         >
-          03 / Obszary zainteresowań
+          01 / Czym się zajmuję
         </p>
 
         <h2 class="text-3xl font-bold tracking-tight">
-          Różne drogi, jeden cel: tworzyć.
+          Piszę, programuję, tworzę.
         </h2>
       </div>
 
@@ -344,6 +207,84 @@ const areas = [
             </span>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="grid gap-10 md:grid-cols-[1fr_1.2fr] md:gap-16">
+      <div>
+        <p
+          class="mb-3 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
+        >
+          02 / Moja historia
+        </p>
+
+        <h2 class="text-3xl font-bold tracking-tight">
+          Od przeróbek do własnych światów.
+        </h2>
+      </div>
+
+      <div class="space-y-5 text-base leading-relaxed text-[var(--app-muted)]">
+        <p>
+          Zaczynałem od przerabiania cudzych skryptów pod własne pomysły.
+          Szybko przestało mi to wystarczać — chciałem wiedzieć, jak te
+          mechanizmy działają i czy potrafię zbudować coś podobnego od zera.
+          Dziś programowanie jest dla mnie narzędziem: sposobem na zamienianie
+          pomysłów w działające aplikacje, systemy i serwery gier.
+        </p>
+
+        <p>
+          Równolegle rozwijałem się w pisaniu — dziś studiuję dziennikarstwo
+          i publikuję tu swoje teksty. Po drodze próbowałem też montażu,
+          produkcji muzycznej i tworzenia treści na YouTube, TikToka
+          i Instagrama, łącznie z transmisjami na żywo. Po przerwie wracam
+          do streamowania.
+        </p>
+
+        <p>
+          Nie muszę być ekspertem we wszystkim. Często zaczyna się od myśli
+          „a może dzisiaj zrobię to?”, a kończy na kilku godzinach poznawania
+          czegoś zupełnie nowego. Najwięcej satysfakcji daje mi moment,
+          w którym umiejętności z różnych dziedzin zaczynają się łączyć.
+        </p>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section
+      class="relative overflow-hidden rounded-2xl border border-[var(--app-border)] bg-[var(--app-surface)] p-8 md:p-12"
+    >
+      <div
+        class="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-[var(--app-accent)] opacity-[0.06] blur-[90px]"
+      ></div>
+
+      <div class="relative">
+        <p
+          class="mb-6 text-sm font-semibold uppercase tracking-widest text-[var(--app-secondary)]"
+        >
+          03 / Moja filozofia
+        </p>
+
+        <blockquote
+          class="max-w-4xl text-2xl font-semibold leading-relaxed tracking-tight md:text-4xl"
+        >
+          „Nie chcę już tworzyć żadnych reguł. Jestem marzycielem.
+          Tworzę światy”
+        </blockquote>
+
+        <p class="mt-6 text-sm text-[var(--app-muted)]">
+          James Halliday, <span class="italic">Ready Player One</span>
+        </p>
+
+        <div class="mt-8 h-px w-16 bg-[var(--app-accent)] opacity-60"></div>
+
+        <p class="mt-8 max-w-2xl leading-relaxed text-[var(--app-muted)]">
+          Ten cytat najlepiej oddaje moje podejście. Nie trzymam się sztywno
+          reguł ani gotowych schematów — szukam własnej drogi. Prosty program,
+          system projektowany od podstaw, historia czy cały wirtualny świat:
+          każdy pomysł jest okazją, żeby sprawdzić, do czego jestem już zdolny
+          i dokąd mogę dojść dalej.
+        </p>
       </div>
     </section>
 
