@@ -42,7 +42,7 @@ const areas = [
     number: '03',
     title: 'Tworzenie',
     description:
-      'Game design, interfejsy, modele 3D, montaż wideo i muzyka. Wracam też do transmisji na żywo — jako PS7CH0 na Kicku i TikToku.',
+      'Game design, interfejsy, modele 3D, montaż wideo i muzyka, a od niedawna także transmisje na żywo jako PS7CH0 na Kicku i TikToku.',
     tags: ['Game design', 'UI/UX', 'Streaming'],
   },
 ]
@@ -237,8 +237,8 @@ const areas = [
           Równolegle rozwijałem się w pisaniu — dziś studiuję dziennikarstwo
           i publikuję tu swoje teksty. Po drodze próbowałem też montażu,
           produkcji muzycznej i tworzenia treści na YouTube, TikToka
-          i Instagrama, łącznie z transmisjami na żywo. Po przerwie wracam
-          do streamowania.
+          i Instagrama. Teraz sprawdzam się w streamingu — nie traktuję go
+          jak pracy, tylko jako hobby i okazję do rozwoju.
         </p>
 
         <p>
@@ -268,8 +268,7 @@ const areas = [
         <blockquote
           class="max-w-4xl text-2xl font-semibold leading-relaxed tracking-tight md:text-4xl"
         >
-          „Nie chcę już tworzyć żadnych reguł. Jestem marzycielem.
-          Tworzę światy”
+          „Nie chcę już więcej zasad. Jestem marzycielem, buduję światy”
         </blockquote>
 
         <p class="mt-6 text-sm text-[var(--app-muted)]">
