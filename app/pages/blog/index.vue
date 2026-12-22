@@ -27,7 +27,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <main>
+  <div>
     <header class="mb-12">
       <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-[var(--app-accent)]">
         Publikacje
@@ -69,5 +69,5 @@ useSeoMeta({
         </p>
       </article>
     </section>
-  </main>
+  </div>
 </template>
