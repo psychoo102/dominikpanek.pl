@@ -38,14 +38,20 @@ const formatDate = (value?: string | Date) =>
         Dziennikarstwo · technologie · projekty
       </p>
 
-      <h1 class="max-w-3xl text-5xl font-bold tracking-tight md:text-7xl">
-        Cześć, jestem Dominik.
-        <span class="text-muted">Piszę, tworzę i sprawdzam nowe pomysły.</span>
+      <!-- Pełne imię i nazwisko w H1, hasło poza nagłówkiem -->
+      <h1 class="max-w-5xl text-5xl font-bold tracking-tight md:text-6xl lg:text-7xl">
+        Cześć, jestem Dominik Panek.
       </h1>
 
+      <p
+        class="mt-2 max-w-5xl text-4xl font-bold tracking-tight text-muted md:text-5xl lg:text-6xl"
+      >
+        Piszę, tworzę i sprawdzam nowe pomysły.
+      </p>
+
       <p class="mt-8 max-w-xl text-lg leading-relaxed text-muted">
-        Student dziennikarstwa na Uniwersytecie Radomskim i pasjonat technologii.
-        Publikuję tu artykuły i publicystykę, opisuję swoje projekty
+        Jestem studentem dziennikarstwa na Uniwersytecie Radomskim i pasjonatem
+        technologii. Publikuję tu artykuły i publicystykę, opisuję swoje projekty
         programistyczne oraz eksperymenty z sieciami i serwerami gier.
       </p>
 
@@ -63,6 +69,52 @@ const formatDate = (value?: string | Date) =>
         >
           Czytaj bloga
         </NuxtLink>
+      </div>
+    </section>
+
+    <section aria-labelledby="about-site-heading">
+      <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-[var(--app-accent)]">
+        Co tu znajdziesz
+      </p>
+      <h2 id="about-site-heading" class="mb-8 text-3xl font-bold tracking-tight">
+        Teksty, kod i nowe pomysły w jednym miejscu.
+      </h2>
+
+      <div class="grid gap-8 md:grid-cols-3">
+        <div>
+          <h3 class="mb-3 text-lg font-bold">
+            Publicystyka i artykuły
+          </h3>
+          <p class="text-sm leading-relaxed text-[var(--app-muted)]">
+            Na blogu piszę o sprawach, które widzę na co dzień, i o tematach,
+            które warto nagłośnić — od życia w mieście po bezpieczeństwo IT.
+            Zależy mi na rzetelnych źródłach i różnych punktach widzenia.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="mb-3 text-lg font-bold">
+            Projekty programistyczne
+          </h3>
+          <p class="text-sm leading-relaxed text-[var(--app-muted)]">
+            Buduję własne systemy, serwery gier i narzędzia sieciowe: od pomysłu,
+            przez architekturę, po działające wdrożenie. W portfolio opisuję
+            każdy projekt i technologie, z których korzystam.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="mb-3 text-lg font-bold">
+            Rozwój i eksperymenty
+          </h3>
+          <p class="text-sm leading-relaxed text-[var(--app-muted)]">
+            Lubię poznawać nowe dziedziny — game design, interfejsy, montaż
+            czy streaming traktuję jako okazję do nauki.
+            <NuxtLink to="/about" class="text-[var(--app-accent)] hover:underline">
+              Więcej o mnie
+            </NuxtLink>
+          </p>
+        </div>
       </div>
     </section>
 
