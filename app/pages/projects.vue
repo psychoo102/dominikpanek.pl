@@ -21,7 +21,7 @@ const statusClasses: Record<ProjectStatus, string> = {
 </script>
 
 <template>
-  <main class="space-y-16 pb-20">
+  <div class="space-y-16 pb-20">
     <!-- Header -->
     <section class="relative overflow-hidden pt-12 md:pt-20">
       <div
@@ -193,5 +193,5 @@ const statusClasses: Record<ProjectStatus, string> = {
         <span aria-hidden="true">→</span>
       </NuxtLink>
     </section>
-  </main>
+  </div>
 </template>
