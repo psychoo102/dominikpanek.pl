@@ -30,6 +30,20 @@ export const projects: Project[] = [
   },
   {
     number: '02',
+    name: 'ToxicZone',
+    category: 'Game servers & web',
+    status: 'W aktywnym rozwoju',
+    statusType: 'active',
+    description:
+      'Sieć serwerów zombie do Counter-Strike 1.6 z rozwojem postaci w stylu RPG. Gracze zdobywają EXP, wybierają klasy i wspólnie bronią się przed hordą.',
+    details:
+      'Projekt łączy serwer gry ze stroną internetową, która na żywo pokazuje liczbę graczy i aktualną mapę. Są na niej także rankingi graczy i klanów, profile ze statystykami oraz publiczna lista banów.',
+    technologies: ['Counter-Strike 1.6', 'Nuxt', 'TypeScript', 'MariaDB', 'Docker'],
+    link: 'https://toxiczone.pl',
+    linkLabel: 'ToxicZone – serwery zombie CS 1.6',
+  },
+  {
+    number: '03',
     name: 'HL Relay',
     category: 'Networking & infrastructure',
     status: 'Eksperymentalny',
@@ -48,7 +62,7 @@ export const projects: Project[] = [
     linkLabel: null,
   },
   {
-    number: '03',
+    number: '04',
     name: 'GoldSrc Query Emulator',
     category: 'Networking & reverse engineering',
     status: 'Prototyp',
@@ -62,7 +76,7 @@ export const projects: Project[] = [
     linkLabel: null,
   },
   {
-    number: '04',
+    number: '05',
     name: 'SlipeServer — ASE Improvements',
     category: 'Open source contribution',
     status: 'Scalony do głównej gałęzi',
