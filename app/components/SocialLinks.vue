@@ -13,6 +13,8 @@ withDefaults(defineProps<{ size?: number }>(), { size: 18 })
         rel="me noopener noreferrer"
         :aria-label="link.name"
         :title="link.name"
+        data-track="Social"
+        :data-track-name="link.name"
         class="flex h-9 w-9 items-center justify-center rounded-lg text-[var(--app-muted)] transition-colors hover:bg-[var(--app-surface)] hover:text-[var(--app-accent)]"
       >
         <svg

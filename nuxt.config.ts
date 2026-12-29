@@ -57,6 +57,16 @@ export default defineNuxtConfig({
     },
   },
 
+  runtimeConfig: {
+    public: {
+      // Bez websiteId (NUXT_PUBLIC_UMAMI_WEBSITE_ID przy budowaniu) statystyki są wyłączone
+      umami: {
+        url: 'https://stats.toxiczone.pl',
+        websiteId: '',
+      },
+    },
+  },
+
   css: ['~/assets/css/main.css'],
 
   vite: {

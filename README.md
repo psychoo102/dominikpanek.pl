@@ -93,6 +93,12 @@ The website is deployed using Cloudflare Pages.
 
 Production deployments are triggered by changes pushed to the configured Git branch.
 
+## Analytics
+
+Privacy-friendly visit statistics run on a self-hosted [Umami](https://umami.is/) instance.
+Set `NUXT_PUBLIC_UMAMI_WEBSITE_ID` as a **build** variable to enable them; without it no script is loaded.
+Outbound link clicks are tracked with `data-track` and `data-track-name` attributes.
+
 ## License
 
 The source code and content in this repository are provided for personal and portfolio purposes.

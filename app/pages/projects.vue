@@ -144,6 +144,8 @@ const statusClasses: Record<ProjectStatus, string> = {
               <a
                 v-if="project.link"
                 :href="project.link"
+                data-track="Projekt"
+                :data-track-name="project.name"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 text-sm font-semibold text-[var(--app-accent)] transition-colors hover:text-[var(--app-secondary)]"

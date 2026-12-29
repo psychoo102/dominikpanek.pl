@@ -129,6 +129,10 @@ useSeoMeta({
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
           <SocialLinks class="-ml-2 sm:ml-0" />
 
+          <NuxtLink to="/privacy" class="text-sm text-muted transition-colors hover:text-foreground">
+            Prywatność
+          </NuxtLink>
+
           <span class="text-sm text-muted">
             Built with Nuxt and 💖.
           </span>
